@@ -1,0 +1,23 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credentials and environment files
+.env
+config.ini
+secrets.json
+
+# Sensitive source data
+data/raw/
+data/processed/
+
+# Generated reports and logs
+reports/
+logs/
+
+# Temporary files
+*.tmp
+*.bak
